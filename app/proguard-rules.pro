@@ -1,0 +1,3 @@
+-keep class com.google.firebase.** { *; }
+-keep class com.bloodbank.app.model.** { *; }
+-dontwarn com.google.firebase.**

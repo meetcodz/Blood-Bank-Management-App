@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Red Palette -->
+    <color name="primary">#E63946</color>
+    <color name="primary_dark">#B00020</color>
+    <color name="primary_light">#FF6B6B</color>
+    <color name="primary_container">#FFEBEE</color>
+
+    <!-- Surface & Background -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FAFAFA</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+    <color name="overlay">#80000000</color>
+
+    <!-- Status -->
+    <color name="status_pending">#F57F17</color>
+    <color name="status_pending_bg">#FFF9C4</color>
+    <color name="status_approved">#2E7D32</color>
+    <color name="status_approved_bg">#E8F5E9</color>
+    <color name="status_rejected">#C62828</color>
+    <color name="status_rejected_bg">#FFEBEE</color>
+
+    <!-- Urgency -->
+    <color name="urgency_low">#43A047</color>
+    <color name="urgency_low_bg">#E8F5E9</color>
+    <color name="urgency_medium">#FB8C00</color>
+    <color name="urgency_medium_bg">#FFF3E0</color>
+    <color name="urgency_high">#E53935</color>
+    <color name="urgency_high_bg">#FFEBEE</color>
+    <color name="urgency_critical">#880E4F</color>
+    <color name="urgency_critical_bg">#FCE4EC</color>
+
+    <!-- Blood Type Chart Colors -->
+    <color name="bt_a_pos">#EF5350</color>
+    <color name="bt_a_neg">#E53935</color>
+    <color name="bt_b_pos">#FF7043</color>
+    <color name="bt_b_neg">#F4511E</color>
+    <color name="bt_ab_pos">#AB47BC</color>
+    <color name="bt_ab_neg">#8E24AA</color>
+    <color name="bt_o_pos">#42A5F5</color>
+    <color name="bt_o_neg">#1E88E5</color>
+
+    <!-- Navigation -->
+    <color name="nav_selected">#C62828</color>
+    <color name="nav_unselected">#9E9E9E</color>
+    <color name="nav_background">#FFFFFF</color>
+
+    <!-- Gradient stops -->
+    <color name="gradient_start">#E63946</color>
+    <color name="gradient_mid">#D32F2F</color>
+    <color name="gradient_end">#9A0007</color>
+</resources>

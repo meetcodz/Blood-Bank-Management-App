@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="blood_types">
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+    <string-array name="urgency_levels">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Critical</item>
+    </string-array>
+    <color name="background">#F5F5F5</color>
+    <color name="bt_a_neg">#E53935</color>
+    <color name="bt_a_pos">#EF5350</color>
+    <color name="bt_ab_neg">#8E24AA</color>
+    <color name="bt_ab_pos">#AB47BC</color>
+    <color name="bt_b_neg">#F4511E</color>
+    <color name="bt_b_pos">#FF7043</color>
+    <color name="bt_o_neg">#1E88E5</color>
+    <color name="bt_o_pos">#42A5F5</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="gradient_end">#9A0007</color>
+    <color name="gradient_mid">#D32F2F</color>
+    <color name="gradient_start">#E63946</color>
+    <color name="nav_background">#FFFFFF</color>
+    <color name="nav_selected">#C62828</color>
+    <color name="nav_unselected">#9E9E9E</color>
+    <color name="overlay">#80000000</color>
+    <color name="primary">#E63946</color>
+    <color name="primary_container">#FFEBEE</color>
+    <color name="primary_dark">#B00020</color>
+    <color name="primary_light">#FF6B6B</color>
+    <color name="status_approved">#2E7D32</color>
+    <color name="status_approved_bg">#E8F5E9</color>
+    <color name="status_pending">#F57F17</color>
+    <color name="status_pending_bg">#FFF9C4</color>
+    <color name="status_rejected">#C62828</color>
+    <color name="status_rejected_bg">#FFEBEE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FAFAFA</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#616161</color>
+    <color name="urgency_critical">#880E4F</color>
+    <color name="urgency_critical_bg">#FCE4EC</color>
+    <color name="urgency_high">#E53935</color>
+    <color name="urgency_high_bg">#FFEBEE</color>
+    <color name="urgency_low">#43A047</color>
+    <color name="urgency_low_bg">#E8F5E9</color>
+    <color name="urgency_medium">#FB8C00</color>
+    <color name="urgency_medium_bg">#FFF3E0</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="avatar_size">56dp</dimen>
+    <dimen name="avatar_size_lg">90dp</dimen>
+    <dimen name="badge_corner_radius">20dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="header_height">200dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="icon_xxl">80dp</dimen>
+    <dimen name="input_corner_radius">12dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="text_display">36sp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_xl">18sp</dimen>
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_xxl">22sp</dimen>
+    <string name="add_donor">Add Donor</string>
+    <string name="add_request">Add Request</string>
+    <string name="address">Address</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="admin_panel">Admin Panel</string>
+    <string name="age">Age</string>
+    <string name="age_distribution">Donor Age Distribution</string>
+    <string name="app_name">BloodConnect</string>
+    <string name="approve">Approve</string>
+    <string name="blood_available">Blood Available</string>
+    <string name="blood_stock">Blood Stock Distribution</string>
+    <string name="blood_type">Blood Type</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="delete">Delete</string>
+    <string name="donation_history">Donation History</string>
+    <string name="donation_requests">Donation Requests</string>
+    <string name="edit_donor">Edit Donor</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="email">Email</string>
+    <string name="error_empty_fields">Please fill all required fields</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="error_invalid_email">Invalid email address</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="firebase_database_url" translatable="false">https://blood-bank2-59d73-default-rtdb.firebaseio.com</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">1095763277770</string>
+    <string name="google_api_key" translatable="false">AIzaSyA7llICj7j4P9qVkXwdsmtNU9Y4EYTM1jk</string>
+    <string name="google_app_id" translatable="false">1:1095763277770:android:fc3e72ff5b51d0e34f8133</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA7llICj7j4P9qVkXwdsmtNU9Y4EYTM1jk</string>
+    <string name="google_storage_bucket" translatable="false">blood-bank2-59d73.firebasestorage.app</string>
+    <string name="have_account">Already have an account? </string>
+    <string name="hospital_name">Hospital Name</string>
+    <string name="is_available_donor">Available to Donate</string>
+    <string name="last_donation">Last Donation</string>
+    <string name="loading">Loading…</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="manage_donors">Manage Donors</string>
+    <string name="manage_requests">Manage Requests</string>
+    <string name="my_profile">My Profile</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_donors">Donors</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nearby_blood_banks">Nearby Blood Banks</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="no_data">No data available</string>
+    <string name="notes">Additional Notes</string>
+    <string name="password">Password</string>
+    <string name="patient_name">Patient Name</string>
+    <string name="pending_requests">Pending Requests</string>
+    <string name="phone">Phone Number</string>
+    <string name="project_id" translatable="false">blood-bank2-59d73</string>
+    <string name="recent_requests">Recent Requests</string>
+    <string name="register">Register</string>
+    <string name="reject">Reject</string>
+    <string name="save">Save</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="statistics">Statistics</string>
+    <string name="submit_request">Submit Request</string>
+    <string name="tagline">Saving Lives Together</string>
+    <string name="tap_marker">Tap a marker for details</string>
+    <string name="times_donated">Times Donated</string>
+    <string name="total_donors">Total Donors</string>
+    <string name="units_needed">Units Needed</string>
+    <string name="urgency_level">Urgency Level</string>
+    <string name="user_login">User Login</string>
+    <string name="view_all">View All</string>
+    <string name="welcome_back">Welcome back,</string>
+    <style name="TextAppearance.BloodBank" parent="TextAppearance.Material3.BodyMedium"/>
+    <style name="TextAppearance.BloodBank.Body">
+        <item name="android:textSize">@dimen/text_md</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextAppearance.BloodBank.Caption">
+        <item name="android:textSize">@dimen/text_sm</item>
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+    <style name="TextAppearance.BloodBank.Heading">
+        <item name="android:textSize">@dimen/text_xxl</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.BloodBank.OnPrimary">
+        <item name="android:textSize">@dimen/text_md</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="TextAppearance.BloodBank.Title">
+        <item name="android:textSize">@dimen/text_xl</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.BloodBank" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorSecondary">@color/primary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="Theme.BloodBank.Splash" parent="Theme.BloodBank">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/gradient_end</item>
+        <item name="android:navigationBarColor">@color/gradient_end</item>
+    </style>
+    <style name="Widget.BloodBank.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+    <style name="Widget.BloodBank.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    <style name="Widget.BloodBank.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">6dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+    <style name="Widget.BloodBank.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipStrokeColor">@color/primary</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="chipBackgroundColor">@android:color/transparent</item>
+    </style>
+    <style name="Widget.BloodBank.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+    </style>
+    <style name="Widget.BloodBank.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+    </style>
+    <style name="Widget.BloodBank.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+</resources>

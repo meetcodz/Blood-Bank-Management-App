@@ -1,0 +1,6 @@
+com.bloodbank.app.test.app-jetified-annotation-experimental-1.3.0-0 C:\Users\modig\.gradle\caches\transforms-3\06f04cbfbba3d1205b82e957d84cd625\transformed\jetified-annotation-experimental-1.3.0\res
+com.bloodbank.app.test.app-jetified-core-1.5.0-1 C:\Users\modig\.gradle\caches\transforms-3\ecb29ad1323c3a6765f864faadefccb1\transformed\jetified-core-1.5.0\res
+com.bloodbank.app.test.app-androidTest-2 C:\Users\modig\OneDrive\Desktop\final_mat\app\build\generated\res\resValues\androidTest\debug
+com.bloodbank.app.test.app-mergeDebugAndroidTestResources-3 C:\Users\modig\OneDrive\Desktop\final_mat\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.bloodbank.app.test.app-mergeDebugAndroidTestResources-4 C:\Users\modig\OneDrive\Desktop\final_mat\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.bloodbank.app.test.app-merged_res-5 C:\Users\modig\OneDrive\Desktop\final_mat\app\build\intermediates\merged_res\debugAndroidTest
